@@ -1,0 +1,9 @@
+com\mycompany\usermanagment\AuthService.class
+com\mycompany\usermanagment\userRepository.class
+com\mycompany\usermanagment\RegisterForm.class
+com\mycompany\usermanagment\UserManagmentApp.class
+com\mycompany\usermanagment\AuthUi.class
+com\mycompany\usermanagment\LoginForm.class
+com\mycompany\usermanagment\user.class
+com\mycompany\usermanagment\Menu.class
+com\mycompany\usermanagment\admin.class
